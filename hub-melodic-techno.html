@@ -109,7 +109,7 @@ body.is-locked>*:not(.password-gate){visibility:hidden}
 .ch-video-ph .ph-badge{font-family:'Bebas Neue',sans-serif;font-size:14px;letter-spacing:.18em;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:5px 18px}
 .ch-video-ph .ph-text{font-size:13px;color:var(--muted)}
 
-/* Download cards（特典・同梱物） */
+/* Download cards（特典） */
 .bonus-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin:24px 0}
 .bonus-card{background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:24px 20px;text-align:center}
 .bonus-card.is-bonus{border-top:3px solid var(--gold)}
@@ -120,11 +120,6 @@ body.is-locked>*:not(.password-gate){visibility:hidden}
 .dl-btn:hover{opacity:.85}
 .dl-btn.disabled{background:var(--border);color:var(--muted);pointer-events:none}
 
-/* EP内のダウンロード行（該当EPの素材） */
-.ep-dl{display:flex;flex-wrap:wrap;align-items:center;gap:14px;background:var(--panel);border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:8px;padding:16px 20px;margin:24px 0}
-.ep-dl-text{flex:1 1 220px;min-width:0}
-.ep-dl-title{font-size:13px;font-weight:700;color:var(--white)}
-.ep-dl-desc{font-size:12px;color:var(--muted);line-height:1.7;margin-top:2px}
 
 /* サンプル実例ブロック（EP04） */
 .sample-ref{background:var(--panel);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;padding:20px 24px;margin:24px 0}
@@ -300,7 +295,7 @@ body.yt-open{overflow:hidden}
       </div>
       <div class="concept-card">
         <h4>2. 手を動かす</h4>
-        <p>同梱のプロジェクトと音源を開いて、同じ手順を自分のPCで再現する</p>
+        <p>自分のプロジェクトを開いて、同じ手順を自分のPCで再現する</p>
       </div>
       <div class="concept-card">
         <h4>3. 記事で復習</h4>
@@ -310,22 +305,15 @@ body.yt-open{overflow:hidden}
 
     <hr>
 
-    <h2>ダウンロード（同梱物）</h2>
-    <p>このコースで使うプロジェクトファイルと音源です。<strong>先にすべてダウンロードしてから</strong>EP01に進んでください。</p>
+    <h2>使用サンプルについて</h2>
+    <p>このコースでは、<strong>サンプルのファイル配布は行いません。</strong>使用しているサンプルには他社が権利を持つものが含まれており、ライセンス上、再配布ができないためです。プロジェクトファイルも同じ理由でお渡しできません。</p>
+    <p>代わりに、<strong>どのサンプルをどこで入手したのかを、各エピソードの本文ですべて公開します。</strong>サンプル名と入手先リンクを記載しているので、同じ音をあなた自身の手元に揃えられます。多くはSpliceで誰でも入手できるものです。</p>
+
+    <div class="info-box">
+      <strong>サンプルが手元になくても、進められます。</strong>同じサンプルを買い揃えることが目的ではありません。「どういう音を、どういう基準で選び、どう処理するか」が分かれば、手持ちの音源でも同じ考え方で組み立てられます。
+    </div>
 
     <div class="bonus-grid">
-      <div class="bonus-card">
-        <div class="bonus-card-icon">🎛️</div>
-        <div class="bonus-card-title">Ableton Live プロジェクトファイル</div>
-        <div class="bonus-card-desc">完成曲のプロジェクト一式。全チャンネル・エフェクトチェーン・オートメーションをそのまま確認できます。</div>
-        <a href="#" class="dl-btn disabled">準備中</a>
-      </div>
-      <div class="bonus-card">
-        <div class="bonus-card-icon">🔊</div>
-        <div class="bonus-card-title">使用音源（サンプル・プリセット）</div>
-        <div class="bonus-card-desc">この1曲の制作に実際に使ったサンプルとプリセット。まったく同じ音を、あなたの手元でも。</div>
-        <a href="#" class="dl-btn disabled">準備中</a>
-      </div>
       <div class="bonus-card">
         <div class="bonus-card-icon">🎵</div>
         <div class="bonus-card-title">完成トラック（WAV / MP3）</div>
@@ -445,14 +433,6 @@ body.yt-open{overflow:hidden}
     <h2>BPMとキーを決める</h2>
     <div class="todo-box">収録後に本文を追加します。</div>
 
-    <div class="ep-dl">
-      <div class="ep-dl-text">
-        <div class="ep-dl-title">EP01 の素材</div>
-        <div class="ep-dl-desc">このEPで使うプロジェクトと音源です。</div>
-      </div>
-      <a href="#" class="dl-btn disabled">準備中</a>
-    </div>
-
     <hr>
 
     <h3>このEPのチェックリスト</h3>
@@ -511,14 +491,6 @@ body.yt-open{overflow:hidden}
 
     <h2>キックとベースを共存させる</h2>
     <div class="todo-box">収録後に本文を追加します。</div>
-
-    <div class="ep-dl">
-      <div class="ep-dl-text">
-        <div class="ep-dl-title">EP02 の素材</div>
-        <div class="ep-dl-desc">キック・ベースのサンプルとプリセットです。</div>
-      </div>
-      <a href="#" class="dl-btn disabled">準備中</a>
-    </div>
 
     <hr>
 
@@ -581,14 +553,6 @@ body.yt-open{overflow:hidden}
 
     <h2>グルーヴを作る</h2>
     <div class="todo-box">収録後に本文を追加します。</div>
-
-    <div class="ep-dl">
-      <div class="ep-dl-text">
-        <div class="ep-dl-title">EP03 の素材</div>
-        <div class="ep-dl-desc">ドラム・パーカッションのサンプルです。</div>
-      </div>
-      <a href="#" class="dl-btn disabled">準備中</a>
-    </div>
 
     <hr>
 
@@ -724,14 +688,6 @@ body.yt-open{overflow:hidden}
     <h2>エフェクトで印象を変える</h2>
     <div class="todo-box">収録後に本文を追加します。</div>
 
-    <div class="ep-dl">
-      <div class="ep-dl-text">
-        <div class="ep-dl-title">EP04 の素材</div>
-        <div class="ep-dl-desc">ボーカル素材とエフェクトチェーンのプリセットです。</div>
-      </div>
-      <a href="#" class="dl-btn disabled">準備中</a>
-    </div>
-
     <hr>
 
     <h3>このEPのチェックリスト</h3>
@@ -790,14 +746,6 @@ body.yt-open{overflow:hidden}
 
     <h2>パッドで空気を作る</h2>
     <div class="todo-box">収録後に本文を追加します。</div>
-
-    <div class="ep-dl">
-      <div class="ep-dl-text">
-        <div class="ep-dl-title">EP05 の素材</div>
-        <div class="ep-dl-desc">シンセのプリセットです。</div>
-      </div>
-      <a href="#" class="dl-btn disabled">準備中</a>
-    </div>
 
     <hr>
 
@@ -861,14 +809,6 @@ body.yt-open{overflow:hidden}
     <h2>オートメーションで動きを出す</h2>
     <div class="todo-box">収録後に本文を追加します。</div>
 
-    <div class="ep-dl">
-      <div class="ep-dl-text">
-        <div class="ep-dl-title">EP06 の素材</div>
-        <div class="ep-dl-desc">FX・ライザー系のサンプルです。</div>
-      </div>
-      <a href="#" class="dl-btn disabled">準備中</a>
-    </div>
-
     <hr>
 
     <h3>このEPのチェックリスト</h3>
@@ -930,14 +870,6 @@ body.yt-open{overflow:hidden}
     <h2>空間の作り方</h2>
     <div class="todo-box">収録後に本文を追加します。</div>
 
-    <div class="ep-dl">
-      <div class="ep-dl-text">
-        <div class="ep-dl-title">EP07 の素材</div>
-        <div class="ep-dl-desc">ミックス済みプロジェクトの参照用ファイルです。</div>
-      </div>
-      <a href="#" class="dl-btn disabled">準備中</a>
-    </div>
-
     <hr>
 
     <h3>このEPのチェックリスト</h3>
@@ -998,14 +930,6 @@ body.yt-open{overflow:hidden}
 
     <h2>書き出しと最終チェック</h2>
     <div class="todo-box">収録後に本文を追加します。</div>
-
-    <div class="ep-dl">
-      <div class="ep-dl-text">
-        <div class="ep-dl-title">EP08 の素材</div>
-        <div class="ep-dl-desc">マスターチェーンのプリセットと完成トラックです。</div>
-      </div>
-      <a href="#" class="dl-btn disabled">準備中</a>
-    </div>
 
     <hr>
 
