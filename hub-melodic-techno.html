@@ -147,6 +147,12 @@ body.is-locked>*:not(.password-gate){visibility:hidden}
 .yt-thumb:hover .yt-play{background:var(--accent);border-color:var(--accent)}
 .yt-thumb:hover .yt-play::before{border-left-color:var(--black)}
 
+/* EP内の動画グリッド（1本でも複数でも） */
+.ep-videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.ep-video .yt-thumb{margin:0 0 8px}
+.ep-video-cap{font-size:12.5px;font-weight:700;color:var(--white);letter-spacing:.04em}
+.ep-video-cap span{display:block;font-weight:400;color:var(--muted);font-size:11.5px;margin-top:2px}
+
 /* YouTube モーダル */
 .yt-modal{position:fixed;inset:0;z-index:12000;display:flex;align-items:center;justify-content:center;padding:24px}
 .yt-modal[hidden]{display:none!important}
@@ -403,13 +409,23 @@ body.yt-open{overflow:hidden}
 
     <div class="ch-video">
       <div class="ch-video-label">まずは動画から</div>
-      <div class="ch-video-frame is-placeholder">
-        <div class="ch-video-ph">
-          <span class="ph-badge">COMING SOON</span>
-          <span class="ph-text">EP01 の動画は準備中です</span>
-        </div>
+      <div class="ep-videos">
+      <div class="ep-video">
+        <button type="button" class="yt-thumb" data-yt="m1M8uScQU0I" data-yt-title="EP01-1" aria-label="EP01-1 を再生">
+          <img src="https://i.ytimg.com/vi/m1M8uScQU0I/maxresdefault.jpg" data-yt-fallback="https://i.ytimg.com/vi/m1M8uScQU0I/hqdefault.jpg" alt="" loading="lazy">
+          <span class="yt-play" aria-hidden="true"></span>
+        </button>
+        <div class="ep-video-cap">EP01-1<span>クリックで再生</span></div>
       </div>
-      <p class="ch-video-note">動画で全体の流れを掴んでから、下の記事で要点を確認してください。</p>
+      <div class="ep-video">
+        <button type="button" class="yt-thumb" data-yt="SnfGwKwDUxs" data-yt-title="EP01-2" aria-label="EP01-2 を再生">
+          <img src="https://i.ytimg.com/vi/SnfGwKwDUxs/maxresdefault.jpg" data-yt-fallback="https://i.ytimg.com/vi/SnfGwKwDUxs/hqdefault.jpg" alt="" loading="lazy">
+          <span class="yt-play" aria-hidden="true"></span>
+        </button>
+        <div class="ep-video-cap">EP01-2<span>クリックで再生</span></div>
+      </div>
+      </div>
+      <p class="ch-video-note">1本目から順に視聴してください。動画で流れを掴んでから、下の記事で要点を確認します。</p>
     </div>
 
     <div class="summary-box">
