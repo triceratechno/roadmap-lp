@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NEW WORLD｜メロディックテクノ 0→1曲完成コース｜トリケラテクノ</title>
-<meta name="description" content="空のプロジェクトから、リリースできる1曲へ。Argy系メロディックテクノを、アイデア出しからマスタリングまで通しで作る動画コース。使用したサンプルは名前と入手先をすべて公開します。">
+<meta name="description" content="空のプロジェクトから、リリースできる1曲へ。Argy「Windowshake」をリファレンスに、アイデア出しからマスタリングまで通しで作る動画コース。使用したサンプルは名前と入手先をすべて公開します。">
 
 <!-- ===========================================================
      差し替えポイント（TODO）：
@@ -159,6 +159,7 @@
   .demo-bar.on { background: var(--accent); }
   .demo-meta { flex: 0 0 auto; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; min-width: 58px; }
   .demo-label { font-size: 12px; color: var(--muted); letter-spacing: 0.06em; }
+  .demo-ref { max-width: 620px; margin: 12px auto 0; text-align: center; font-size: 11.5px; color: var(--muted); line-height: 1.8; }
   .demo-time { font-size: 13px; color: var(--muted); font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.05em; }
   @media (max-width: 500px) { .demo-card { gap: 12px; padding: 16px; } .demo-label { display: none; } .demo-meta { min-width: 40px; } }
 
@@ -402,7 +403,7 @@
       <li>無期限アクセス・視聴期限なし</li>
     </ul>
 
-    <p class="demo-lead reveal">そしてこのコースで、<strong>実際にこの1曲が完成します。</strong><br>下の再生ボタンで、これから作るトラックをまずは聴いてください。</p>
+    <p class="demo-lead reveal">聴き覚えがあるかもしれません。これは <strong>Argy「Windowshake」を徹底的に研究して作った1曲</strong>です。<br>「あの質感をどう作るか」を、工程ごとに日本語で分解していきます。<br>下の再生ボタンで、<strong>これからあなたが作るトラック</strong>をまずは聴いてください。</p>
     <!-- コースデモ音源：course-demo.mp3 をリポジトリに置くと再生されます -->
     <div class="demo-card reveal">
       <button class="demo-play" id="demoPlay" type="button" aria-label="コースデモを再生">
@@ -413,6 +414,7 @@
       <div class="demo-meta"><span class="demo-label">コースデモ</span><span class="demo-time" id="demoTime">0:00</span></div>
       <audio id="demoAudio" src="course-demo.mp3" preload="none"></audio>
     </div>
+    <p class="demo-ref reveal">コースデモ ／ Argy「Windowshake」リファレンス ── トリケラテクノ制作のオリジナル楽曲です（公式音源ではありません）</p>
   </div>
 </section>
 
@@ -463,6 +465,18 @@
         <span class="cur-hint">横にスワイプ</span>
         <button type="button" id="curNext" aria-label="次へ">&#8250;</button>
       </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<!-- ========== 4.5 REFERENCE ========== -->
+<section class="section">
+  <div class="wrap">
+    <div class="proj reveal">
+      <h3>リファレンスは、Argy「Windowshake」。</h3>
+      <p>独学の壁は「お手本がないこと」です。このコースでは実在のトラックを1曲まるごとリファレンスに据え、構成・メロディ・音色・エフェクトの各工程を分解して再現していきます。<br><br>身につけるのは<strong style="color:var(--white);">コピーする技術ではなく、同じ水準の音を自分で組み立てる力</strong>です。ここで覚えた工程は、そのままあなた自身の曲に転用できます。<span class="note">※ 公式音源・公式サンプルパックではありません。トリケラテクノが独自に解析・再構築し、日本語で解説したオリジナル教材です。Argy本人および関係者とは一切関係がありません。</span></p>
     </div>
   </div>
 </section>
@@ -578,6 +592,10 @@
       <details>
         <summary><span class="q"><span class="mk">Q</span>いつまで視聴できますか？</span><span class="chev"></span></summary>
         <div class="a">買い切り・無期限アクセスです。視聴期限はありません。購入後は、いつでも何度でも見返せます。</div>
+      </details>
+      <details>
+        <summary><span class="q"><span class="mk">Q</span>デモの曲はArgyの楽曲ですか？</span><span class="chev"></span></summary>
+        <div class="a">いいえ。Argy「Windowshake」をリファレンスとして、<strong>トリケラテクノが独自に制作したオリジナル楽曲</strong>です。Argy本人および関係者とは一切関係がなく、公式音源でもありません。コースでは、この質感に到達するための制作工程・メロディの考え方・エフェクト処理を日本語で解説します。</div>
       </details>
       <details>
         <summary><span class="q"><span class="mk">Q</span>音源やプロジェクトファイルは付属しますか？</span><span class="chev"></span></summary>
