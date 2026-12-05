@@ -152,6 +152,9 @@ body.is-locked>*:not(.password-gate){visibility:hidden}
 .ep-video .yt-thumb{margin:0 0 8px}
 .ep-video-cap{font-size:12.5px;font-weight:700;color:var(--white);letter-spacing:.04em}
 .ep-video-cap span{display:block;font-weight:400;color:var(--muted);font-size:11.5px;margin-top:2px}
+.yt-dur{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.82);color:#fff;font-family:'Noto Sans JP',sans-serif;font-size:12px;font-weight:700;letter-spacing:.04em;padding:3px 8px;border-radius:4px;pointer-events:none}
+.ep-videos-total{font-size:12px;color:var(--muted);letter-spacing:.04em;margin:0 0 14px}
+.ep-videos-total strong{color:var(--accent);font-weight:700}
 
 /* YouTube モーダル */
 .yt-modal{position:fixed;inset:0;z-index:12000;display:flex;align-items:center;justify-content:center;padding:24px}
@@ -281,11 +284,13 @@ body.yt-open{overflow:hidden}
 
     <div class="ch-video">
       <div class="ch-video-label">まずは動画から</div>
+      <p class="ep-videos-total">全1本 ・ 合計 <strong>約3分</strong></p>
       <div class="ep-videos">
         <div class="ep-video">
           <button type="button" class="yt-thumb" data-yt="2DVBdy7yMv0" data-yt-title="はじめに　コース全体の進め方" aria-label="はじめに コース全体の進め方 を再生">
             <img src="https://i.ytimg.com/vi/2DVBdy7yMv0/maxresdefault.jpg" data-yt-fallback="https://i.ytimg.com/vi/2DVBdy7yMv0/hqdefault.jpg" alt="" loading="lazy">
             <span class="yt-play" aria-hidden="true"></span>
+            <span class="yt-dur">約3分</span>
           </button>
           <div class="ep-video-cap">はじめに<span>コース全体の進め方</span></div>
         </div>
@@ -420,11 +425,13 @@ body.yt-open{overflow:hidden}
 
     <div class="ch-video">
       <div class="ch-video-label">まずは動画から</div>
+      <p class="ep-videos-total">全2本 ・ 合計 <strong>約14分</strong></p>
       <div class="ep-videos">
       <div class="ep-video">
         <button type="button" class="yt-thumb" data-yt="m1M8uScQU0I" data-yt-title="EP01-1　楽曲完成の全体像と楽曲展開構成" aria-label="EP01-1 楽曲完成の全体像と楽曲展開構成 を再生">
           <img src="https://i.ytimg.com/vi/m1M8uScQU0I/maxresdefault.jpg" data-yt-fallback="https://i.ytimg.com/vi/m1M8uScQU0I/hqdefault.jpg" alt="" loading="lazy">
           <span class="yt-play" aria-hidden="true"></span>
+          <span class="yt-dur">約9分</span>
         </button>
         <div class="ep-video-cap">EP01-1<span>楽曲完成の全体像と楽曲展開構成</span></div>
       </div>
@@ -432,6 +439,7 @@ body.yt-open{overflow:hidden}
         <button type="button" class="yt-thumb" data-yt="SnfGwKwDUxs" data-yt-title="EP01-2　楽曲の構成要素" aria-label="EP01-2 楽曲の構成要素 を再生">
           <img src="https://i.ytimg.com/vi/SnfGwKwDUxs/maxresdefault.jpg" data-yt-fallback="https://i.ytimg.com/vi/SnfGwKwDUxs/hqdefault.jpg" alt="" loading="lazy">
           <span class="yt-play" aria-hidden="true"></span>
+          <span class="yt-dur">約5分</span>
         </button>
         <div class="ep-video-cap">EP01-2<span>楽曲の構成要素</span></div>
       </div>
@@ -493,11 +501,13 @@ body.yt-open{overflow:hidden}
 
     <div class="ch-video">
       <div class="ch-video-label">まずは動画から</div>
+      <p class="ep-videos-total">全3本 ・ 合計 <strong>約15分</strong></p>
       <div class="ep-videos">
         <div class="ep-video">
           <button type="button" class="yt-thumb" data-yt="Ws7SuHKHrZc" data-yt-title="EP02-1　キックを選んでエフェクトをかける" aria-label="EP02-1 キックを選んでエフェクトをかける を再生">
             <img src="https://i.ytimg.com/vi/Ws7SuHKHrZc/maxresdefault.jpg" data-yt-fallback="https://i.ytimg.com/vi/Ws7SuHKHrZc/hqdefault.jpg" alt="" loading="lazy">
             <span class="yt-play" aria-hidden="true"></span>
+            <span class="yt-dur">約6分</span>
           </button>
           <div class="ep-video-cap">EP02-1<span>キックを選んでエフェクトをかける</span></div>
         </div>
@@ -505,6 +515,7 @@ body.yt-open{overflow:hidden}
           <button type="button" class="yt-thumb" data-yt="VSo8iGxmP1Q" data-yt-title="EP02-2　キックにレイヤーを足す" aria-label="EP02-2 キックにレイヤーを足す を再生">
             <img src="https://i.ytimg.com/vi/VSo8iGxmP1Q/maxresdefault.jpg" data-yt-fallback="https://i.ytimg.com/vi/VSo8iGxmP1Q/hqdefault.jpg" alt="" loading="lazy">
             <span class="yt-play" aria-hidden="true"></span>
+            <span class="yt-dur">約3分</span>
           </button>
           <div class="ep-video-cap">EP02-2<span>キックにレイヤーを足す</span></div>
         </div>
@@ -512,6 +523,7 @@ body.yt-open{overflow:hidden}
           <button type="button" class="yt-thumb" data-yt="zy0hZB5B-pI" data-yt-title="EP02-3　レイヤーと合わせてキックを完成させる" aria-label="EP02-3 レイヤーと合わせてキックを完成させる を再生">
             <img src="https://i.ytimg.com/vi/zy0hZB5B-pI/maxresdefault.jpg" data-yt-fallback="https://i.ytimg.com/vi/zy0hZB5B-pI/hqdefault.jpg" alt="" loading="lazy">
             <span class="yt-play" aria-hidden="true"></span>
+            <span class="yt-dur">約6分</span>
           </button>
           <div class="ep-video-cap">EP02-3<span>レイヤーと合わせてキックを完成させる</span></div>
         </div>
