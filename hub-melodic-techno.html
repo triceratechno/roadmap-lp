@@ -154,7 +154,12 @@ body.is-locked>*:not(.password-gate){visibility:hidden}
 .ep-video-cap span{display:block;font-weight:400;color:var(--muted);font-size:11.5px;margin-top:2px}
 .yt-dur{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.82);color:#fff;font-family:'Noto Sans JP',sans-serif;font-size:12px;font-weight:700;letter-spacing:.04em;padding:3px 8px;border-radius:4px;pointer-events:none}
 .ep-videos-total{font-size:12px;color:var(--muted);letter-spacing:.04em;margin:0 0 14px}
-.ep-videos-total strong{color:var(--accent);font-weight:700}
+".ep-videos-total strong{color:var(--accent);font-weight:700}
+.bonus-sec{border:1px solid rgba(245,197,24,.3);border-left:3px solid var(--gold);border-radius:10px;background:rgba(245,197,24,.03);padding:26px 28px;margin:32px 0}
+.bonus-sec-label{display:inline-block;font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:.18em;color:var(--gold);border:1px solid var(--gold);border-radius:3px;padding:3px 10px;margin-bottom:14px}
+.bonus-sec h3{margin:0 0 10px;font-size:16px;font-weight:700;color:var(--white)}
+.bonus-sec>p{font-size:13px;color:var(--muted);line-height:1.8;margin-bottom:20px}
+@media (max-width:560px){.bonus-sec{padding:22px 18px}}
 
 /* YouTube モーダル */
 .yt-modal{position:fixed;inset:0;z-index:12000;display:flex;align-items:center;justify-content:center;padding:24px}
@@ -619,6 +624,28 @@ body.yt-open{overflow:hidden}
     </div>
 
     <div class="todo-box">このEPの記事は準備中です。動画の公開にあわせて追加します。</div>
+
+    <div class="bonus-sec">
+      <span class="bonus-sec-label">BONUS</span>
+      <h3>購入者特典｜Valhalla Room 徹底解剖</h3>
+      <p>本編で使用しているリバーブ「Valhalla Room」を、パラメーター単位で掘り下げた解説動画です。本編の流れとは別に、プラグインそのものを理解したい方向けの特典コンテンツです。</p>
+      <div class="ep-videos">
+        <div class="ep-video">
+          <button type="button" class="yt-thumb" data-yt="WgxLvb6VhYU" data-yt-title="Valhalla Room 徹底解剖 ①" aria-label="Valhalla Room 徹底解剖 1 を再生">
+            <img src="https://i.ytimg.com/vi/WgxLvb6VhYU/maxresdefault.jpg" data-yt-fallback="https://i.ytimg.com/vi/WgxLvb6VhYU/hqdefault.jpg" alt="" loading="lazy">
+            <span class="yt-play" aria-hidden="true"></span>
+          </button>
+          <div class="ep-video-cap">Valhalla Room 徹底解剖 ①</div>
+        </div>
+        <div class="ep-video">
+          <button type="button" class="yt-thumb" data-yt="3eOn-glRRB0" data-yt-title="Valhalla Room 徹底解剖 ②" aria-label="Valhalla Room 徹底解剖 2 を再生">
+            <img src="https://i.ytimg.com/vi/3eOn-glRRB0/maxresdefault.jpg" data-yt-fallback="https://i.ytimg.com/vi/3eOn-glRRB0/hqdefault.jpg" alt="" loading="lazy">
+            <span class="yt-play" aria-hidden="true"></span>
+          </button>
+          <div class="ep-video-cap">Valhalla Room 徹底解剖 ②</div>
+        </div>
+      </div>
+    </div>
 
     <div class="ch-footer">
       <button class="next-btn" data-next="ep04">EP04 へ進む →</button>
