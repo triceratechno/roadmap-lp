@@ -178,7 +178,14 @@ button.dl-btn{border:none;cursor:pointer;font-family:'Noto Sans JP',sans-serif}
 
 .bonus-sec-label{display:inline-block;font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:.18em;color:var(--gold);border:1px solid var(--gold);border-radius:3px;padding:3px 10px;margin-bottom:14px}
 .bonus-sec h3{margin:0 0 10px;font-size:16px;font-weight:700;color:var(--white)}
-.bonus-sec>p{font-size:13px;color:var(--muted);line-height:1.8;margin-bottom:20px}
+".bonus-sec>p{font-size:13px;color:var(--muted);line-height:1.8;margin-bottom:20px}
+.bonus-sec+.bonus-sec{margin-top:20px}
+.guide-list{display:flex;flex-direction:column;gap:22px}
+.guide-item a{display:block;border:1px solid var(--border);border-radius:8px;overflow:hidden;transition:border-color .2s}
+.guide-item a:hover{border-color:var(--gold)}
+.guide-item img{width:100%;height:auto;display:block}
+.guide-cap{font-size:12.5px;font-weight:700;color:var(--white);letter-spacing:.04em;margin-top:9px}
+.guide-cap span{display:block;font-weight:400;color:var(--muted);font-size:11.5px;line-height:1.75;margin-top:3px}
 @media (max-width:560px){.bonus-sec{padding:22px 18px}}
 
 /* YouTube モーダル */
@@ -554,6 +561,22 @@ body.yt-open{overflow:hidden}
             <span class="yt-dur">約19分</span>
           </button>
           <div class="ep-video-cap">Drum Buss 完全解説<span>Ableton Live 標準プラグイン</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bonus-sec">
+      <span class="bonus-sec-label">BONUS</span>
+      <h3>購入者特典｜ミックスの基準値ガイド</h3>
+      <p>各パートをどのくらいの音量で鳴らせばいいのか。その基準値を1枚にまとめた図です。迷ったときの出発点として使ってください。画像をクリックすると原寸で開きます。</p>
+      <div class="guide-list">
+        <div class="guide-item">
+          <a href="guide-vu.webp" target="_blank" rel="noopener"><img src="guide-vu.webp" alt="VU PERFECT GUIDE：エフェクトを通す前の音量基準値" loading="lazy"></a>
+          <div class="guide-cap">VU PERFECT GUIDE<span>エフェクトを通す<strong>前</strong>の、各パートの音量基準値。VUメーターで合わせるときに使います。</span></div>
+        </div>
+        <div class="guide-item">
+          <a href="guide-leveling.webp" target="_blank" rel="noopener"><img src="guide-leveling.webp" alt="LEVELING GUIDE：キックを基準にしたボリューム基準値" loading="lazy"></a>
+          <div class="guide-cap">LEVELING GUIDE<span><strong>キックを0dBの基準</strong>にしたときの、各パートのボリューム基準値。フェーダーで音量バランスを取るときに使います。</span></div>
         </div>
       </div>
     </div>
