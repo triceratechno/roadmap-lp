@@ -124,6 +124,7 @@ body.is-locked>*:not(.password-gate){visibility:hidden}
 .line-btn{display:inline-flex;align-items:center;gap:8px;margin-top:14px;background:#06C755;color:#fff;font-family:'Noto Sans JP',sans-serif;font-size:13px;font-weight:700;letter-spacing:.04em;padding:11px 22px;border-radius:6px;text-decoration:none;transition:opacity .2s}
 .line-btn:hover{opacity:.85}
 .line-btn svg{width:18px;height:18px;flex:0 0 auto;fill:currentColor}
+button.dl-btn{border:none;cursor:pointer;font-family:'Noto Sans JP',sans-serif}
 
 
 /* サンプル実例ブロック（EP04） */
@@ -414,27 +415,27 @@ body.yt-open{overflow:hidden}
     <h2>購入者限定特典</h2>
     <p>販売ページには掲載していない、購入者だけの特典です。</p>
     <div class="info-box">
-      <strong>特典は準備中です。</strong>内容が確定しだい、このページに追加します。ダウンロードできるようになったタイミングで、公式LINEからお知らせします。
+      特典は<strong>随時追加しています。</strong>新しく追加されたタイミングで、公式LINEからお知らせします。
     </div>
 
     <div class="bonus-grid">
       <div class="bonus-card is-bonus">
-        <div class="bonus-card-icon">🎁</div>
-        <div class="bonus-card-title">特典 1</div>
-        <div class="bonus-card-desc">内容は準備中です。</div>
-        <a href="#" class="dl-btn disabled">準備中</a>
+        <div class="bonus-card-icon">🔒</div>
+        <div class="bonus-card-title">特典 1｜完全非公開の解説動画</div>
+        <div class="bonus-card-desc">本編で使ったプラグインやテクニックを、単体で深掘りした動画。Web上のどこにも公開していない、購入者だけが見られる解説です。現在 <strong>全7本・約89分</strong>。各エピソードの BONUS セクションに掲載しています。</div>
+        <button type="button" class="dl-btn" data-next="ep01">EP01 で見る →</button>
       </div>
       <div class="bonus-card is-bonus">
         <div class="bonus-card-icon">🎁</div>
         <div class="bonus-card-title">特典 2</div>
-        <div class="bonus-card-desc">内容は準備中です。</div>
+        <div class="bonus-card-desc">内容は準備中です。確定しだい、このページに追加します。</div>
         <a href="#" class="dl-btn disabled">準備中</a>
       </div>
       <div class="bonus-card is-bonus">
-        <div class="bonus-card-icon">🎁</div>
-        <div class="bonus-card-title">特典 3</div>
-        <div class="bonus-card-desc">内容は準備中です。</div>
-        <a href="#" class="dl-btn disabled">準備中</a>
+        <div class="bonus-card-icon">🎫</div>
+        <div class="bonus-card-title">特典 3｜PROコース 5,000円引き</div>
+        <div class="bonus-card-desc">次のステップ「ロードマップ PROコース」を、購入者限定の割引価格で受講できます。詳細は「さいごに」の章に掲載しています。</div>
+        <button type="button" class="dl-btn" data-next="outro">さいごに で見る →</button>
       </div>
     </div>
 
@@ -1143,7 +1144,7 @@ body.yt-open{overflow:hidden}
     </a>
 
     <h2>購入者限定の割引</h2>
-    <p>このコースの購入者は、ロードマップを割引価格で受講できます。</p>
+    <p>このコースの購入者は、ロードマップ PROコースを <strong>5,000円引き</strong> で受講できます。</p>
     <div class="info-box">
       <strong>割引コードは準備中です。</strong>確定しだい、このページに掲載し、公式LINEからお知らせします。
     </div>
@@ -1153,6 +1154,11 @@ body.yt-open{overflow:hidden}
     <h2>感想を聞かせてください</h2>
     <p>完成した曲を、ぜひ聴かせてください。公式LINEにメッセージを送ってもらえれば、私が聴きます。</p>
     <p>質問や、詰まったところがあれば、それも遠慮なく送ってください。</p>
+
+    <a class="line-btn" href="https://lin.ee/v6dkliC" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 5.73 2 10.33c0 4.12 3.55 7.57 8.35 8.22.33.07.77.22.88.5.1.26.07.66.03.92l-.14.85c-.04.25-.2.98.86.53 1.06-.45 5.7-3.36 7.78-5.75C21.3 13.9 22 12.2 22 10.33 22 5.73 17.52 2 12 2zM8.2 13.1H6.3a.4.4 0 0 1-.4-.4V8.9a.4.4 0 0 1 .8 0v3.4h1.5a.4.4 0 0 1 0 .8zm1.6-.4a.4.4 0 0 1-.8 0V8.9a.4.4 0 0 1 .8 0v3.8zm4.5 0a.4.4 0 0 1-.72.24L11.8 10.4v2.3a.4.4 0 0 1-.8 0V8.9a.4.4 0 0 1 .72-.24l1.78 2.55V8.9a.4.4 0 0 1 .8 0v3.8zm3.1-2.3a.4.4 0 0 1 0 .8h-1.5v.7h1.5a.4.4 0 0 1 0 .8h-1.9a.4.4 0 0 1-.4-.4V8.9a.4.4 0 0 1 .4-.4h1.9a.4.4 0 0 1 0 .8h-1.5v.7h1.5z"/></svg>
+      公式LINEで感想を送る
+    </a>
 
     <div class="ch-footer">
       <button class="next-btn" data-next="intro">はじめに に戻る</button>
