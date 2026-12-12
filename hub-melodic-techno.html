@@ -118,15 +118,15 @@ body.is-locked>*:not(.password-gate){visibility:hidden}
 .bonus-card-desc{font-size:12px;color:var(--muted);margin-bottom:16px;line-height:1.7}
 .dl-btn{display:inline-block;background:var(--gold);color:var(--black);font-size:12px;font-weight:700;letter-spacing:.06em;padding:8px 20px;border-radius:4px;text-decoration:none;transition:opacity .2s}
 .dl-btn:hover{opacity:.85}
-".dl-btn.disabled{background:var(--border);color:var(--muted);pointer-events:none}
+.dl-btn.disabled{background:var(--border);color:var(--muted);pointer-events:none}
 
 /* 公式LINEボタン */
-.line-btn{display:inline-flex;align-items:center;gap:8px;margin-top:14px;background:#06C755;color:#fff;font-family:'Noto Sans JP',sans-serif;font-size:13px;font-weight:700;letter-spacing:.04em;padding:11px 22px;border-radius:6px;text-decoration:none;transition:opacity .2s}
-.line-btn:hover{opacity:.85}
-.line-btn svg{width:18px;height:18px;flex:0 0 auto;fill:currentColor}
+.line-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:fit-content;max-width:100%;margin:22px auto;background:#06C755;color:#fff!important;font-family:'Noto Sans JP',sans-serif;font-size:15px;font-weight:700;letter-spacing:.04em;padding:16px 36px;border-radius:8px;text-decoration:none;box-shadow:0 6px 24px rgba(6,199,85,.28);transition:background .2s,transform .2s}
+.line-btn:hover{background:#05b34c;transform:translateY(-1px)}
+.line-btn svg{width:20px;height:20px;flex:0 0 auto;fill:#fff}
 button.dl-btn{border:none;cursor:pointer;font-family:'Noto Sans JP',sans-serif}
-.line-btn.is-sm{font-size:12px;padding:8px 16px;margin-top:0}
-.line-btn.is-sm svg{width:15px;height:15px}
+.line-btn.is-sm{font-size:12.5px;padding:10px 18px;margin:0 auto;box-shadow:none}
+.line-btn.is-sm svg{width:16px;height:16px}
 
 
 /* サンプル実例ブロック（EP04） */
@@ -469,12 +469,11 @@ body.yt-open{overflow:hidden}
 
     <div class="info-box">
       <strong>質問がある方へ：</strong>詰まったところがあれば、公式LINEからメッセージを送ってください。
-      <br>
-      <a class="line-btn" href="https://lin.ee/v6dkliC" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 5.73 2 10.33c0 4.12 3.55 7.57 8.35 8.22.33.07.77.22.88.5.1.26.07.66.03.92l-.14.85c-.04.25-.2.98.86.53 1.06-.45 5.7-3.36 7.78-5.75C21.3 13.9 22 12.2 22 10.33 22 5.73 17.52 2 12 2zM8.2 13.1H6.3a.4.4 0 0 1-.4-.4V8.9a.4.4 0 0 1 .8 0v3.4h1.5a.4.4 0 0 1 0 .8zm1.6-.4a.4.4 0 0 1-.8 0V8.9a.4.4 0 0 1 .8 0v3.8zm4.5 0a.4.4 0 0 1-.72.24L11.8 10.4v2.3a.4.4 0 0 1-.8 0V8.9a.4.4 0 0 1 .72-.24l1.78 2.55V8.9a.4.4 0 0 1 .8 0v3.8zm3.1-2.3a.4.4 0 0 1 0 .8h-1.5v.7h1.5a.4.4 0 0 1 0 .8h-1.9a.4.4 0 0 1-.4-.4V8.9a.4.4 0 0 1 .4-.4h1.9a.4.4 0 0 1 0 .8h-1.5v.7h1.5z"/></svg>
-        公式LINEで質問する
-      </a>
     </div>
+    <a class="line-btn" href="https://lin.ee/v6dkliC" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 5.73 2 10.33c0 4.12 3.55 7.57 8.35 8.22.33.07.77.22.88.5.1.26.07.66.03.92l-.14.85c-.04.25-.2.98.86.53 1.06-.45 5.7-3.36 7.78-5.75C21.3 13.9 22 12.2 22 10.33 22 5.73 17.52 2 12 2zM8.2 13.1H6.3a.4.4 0 0 1-.4-.4V8.9a.4.4 0 0 1 .8 0v3.4h1.5a.4.4 0 0 1 0 .8zm1.6-.4a.4.4 0 0 1-.8 0V8.9a.4.4 0 0 1 .8 0v3.8zm4.5 0a.4.4 0 0 1-.72.24L11.8 10.4v2.3a.4.4 0 0 1-.8 0V8.9a.4.4 0 0 1 .72-.24l1.78 2.55V8.9a.4.4 0 0 1 .8 0v3.8zm3.1-2.3a.4.4 0 0 1 0 .8h-1.5v.7h1.5a.4.4 0 0 1 0 .8h-1.9a.4.4 0 0 1-.4-.4V8.9a.4.4 0 0 1 .4-.4h1.9a.4.4 0 0 1 0 .8h-1.5v.7h1.5z"/></svg>
+      公式LINEで質問する
+    </a>
 
     <div class="ch-footer">
       <button class="next-btn" data-next="ep01">EP01 へ進む →</button>
