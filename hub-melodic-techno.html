@@ -185,7 +185,17 @@ button.dl-btn{border:none;cursor:pointer;font-family:'Noto Sans JP',sans-serif}
 .guide-item a:hover{border-color:var(--gold)}
 .guide-item img{width:100%;height:auto;display:block}
 .guide-cap{font-size:12.5px;font-weight:700;color:var(--white);letter-spacing:.04em;margin-top:9px}
-.guide-cap span{display:block;font-weight:400;color:var(--muted);font-size:11.5px;line-height:1.75;margin-top:3px}
+".guide-cap span{display:block;font-weight:400;color:var(--muted);font-size:11.5px;line-height:1.75;margin-top:3px}
+
+/* クーポンコード */
+.coupon{border:1px solid var(--gold);border-radius:10px;background:rgba(245,197,24,.05);padding:24px 26px;margin:22px 0;text-align:center}
+.coupon-label{font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:.18em;color:var(--gold);margin-bottom:10px}
+.coupon-code{display:inline-block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:clamp(22px,4.5vw,30px);font-weight:700;letter-spacing:.14em;color:var(--white);background:var(--black);border:1px dashed var(--gold);border-radius:6px;padding:12px 24px;word-break:break-all}
+.coupon-note{font-size:12px;color:var(--muted);line-height:1.8;margin-top:12px}
+.coupon-list{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-direction:column;gap:7px;text-align:left}
+.coupon-list li{position:relative;padding-left:22px;font-size:13px;color:#ccc;line-height:1.7;margin:0}
+.coupon-list li::before{content:"✓";position:absolute;left:2px;top:0;color:var(--gold);font-weight:700}
+.coupon-list li strong{color:var(--white)}
 @media (max-width:560px){.bonus-sec{padding:22px 18px}}
 
 /* YouTube モーダル */
@@ -444,7 +454,7 @@ body.yt-open{overflow:hidden}
       <div class="bonus-card is-bonus">
         <div class="bonus-card-icon">🎫</div>
         <div class="bonus-card-title">特典 3｜PROコース 5,000円引き</div>
-        <div class="bonus-card-desc">次のステップ「ロードマップ PROコース」を、購入者限定の割引価格で受講できます。詳細は「さいごに」の章に掲載しています。</div>
+        <div class="bonus-card-desc">次のステップ「ロードマップ PROコース」が <strong>5,000円引き</strong> になる割引コードです。全3プランで使えて、有効期限はありません。コードは「さいごに」の章に掲載しています。</div>
         <button type="button" class="dl-btn" data-next="outro">さいごに で見る →</button>
       </div>
     </div>
@@ -1203,10 +1213,20 @@ body.yt-open{overflow:hidden}
     </a>
 
     <h2>購入者限定の割引</h2>
-    <p>このコースの購入者は、ロードマップ PROコースを <strong>5,000円引き</strong> で受講できます。</p>
-    <div class="info-box">
-      <strong>割引コードは準備中です。</strong>確定しだい、このページに掲載し、公式LINEからお知らせします。
+    <p>このコースの購入者は、ロードマップ PROコースを <strong>5,000円引き</strong> で受講できます。購入手続きの画面で、下の割引コードを入力してください。</p>
+
+    <div class="coupon">
+      <div class="coupon-label">COUPON CODE</div>
+      <div class="coupon-code">NEWWORLD5000</div>
+      <p class="coupon-note">決済画面の「プロモーションコード」欄に入力すると、<strong style="color:var(--white);">5,000円</strong> が割り引かれます。<br>有効期限はありません。使いたくなったタイミングでどうぞ。</p>
     </div>
+
+    <p>対象は、ロードマップ PROコースの<strong>3プランすべて</strong>です。</p>
+    <ul class="coupon-list">
+      <li><strong>サポートなし</strong>　¥9,800 → <strong>¥4,800</strong></li>
+      <li><strong>3ヶ月サポート付き</strong>　¥39,800 → <strong>¥34,800</strong></li>
+      <li><strong>3ヶ月サポート + ビデオコンサル10回</strong>　¥129,800 → <strong>¥124,800</strong></li>
+    </ul>
 
     <hr>
 
