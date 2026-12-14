@@ -197,11 +197,6 @@ button.dl-btn{border:none;cursor:pointer;font-family:'Noto Sans JP',sans-serif}
 .coupon-list li::before{content:"✓";position:absolute;left:2px;top:0;color:var(--gold);font-weight:700}
 ".coupon-list li strong{color:var(--white)}
 
-/* Splice コレクション */
-.splice-box{border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;background:var(--panel);padding:24px 26px;margin:22px 0;text-align:center}
-.splice-box p{font-size:13px;color:var(--muted);line-height:1.8;margin:0 0 16px}
-.splice-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--accent);color:var(--black)!important;font-size:14px;font-weight:700;letter-spacing:.04em;padding:14px 30px;border-radius:8px;text-decoration:none;box-shadow:0 6px 24px rgba(0,200,255,.25);transition:background .2s,transform .2s}
-.splice-btn:hover{background:#2ad4ff;transform:translateY(-1px)}
 @media (max-width:560px){.bonus-sec{padding:22px 18px}}
 
 /* YouTube モーダル */
@@ -424,11 +419,6 @@ body.yt-open{overflow:hidden}
     <p>このコースでは、<strong>サンプルのファイル配布は行いません。</strong>使用しているサンプルには他社が権利を持つものが含まれており、ライセンス上、再配布ができないためです。プロジェクトファイルも同じ理由でお渡しできません。</p>
     <p>代わりに、<strong>どのサンプルをどこで入手したのかを、各エピソードの本文ですべて公開します。</strong>サンプル名と入手先リンクを記載しているので、同じ音をあなた自身の手元に揃えられます。多くはSpliceで誰でも入手できるものです。</p>
 
-    <div class="splice-box">
-      <p>このコースで使用しているサンプルを、<strong style="color:var(--white);">Spliceのコレクションにまとめました。</strong><br>ここから、必要なものをまとめて手元に揃えられます。</p>
-      <a class="splice-btn" href="https://splice.com/sounds/collections/qsdhuxhylqmekfl1swpxe5bzz1m" target="_blank" rel="noopener">Spliceのコレクションを開く →</a>
-    </div>
-
     <div class="info-box">
       <strong>サンプルが手元になくても、進められます。</strong>同じサンプルを買い揃えることが目的ではありません。「どういう音を、どういう基準で選び、どう処理するか」が分かれば、手持ちの音源でも同じ考え方で組み立てられます。
     </div>
@@ -439,6 +429,12 @@ body.yt-open{overflow:hidden}
         <div class="bonus-card-title">完成トラック（MP3）</div>
         <div class="bonus-card-desc">このコースで作る完成形（フル尺 4分59秒）。まず聴いて、ゴールのイメージを掴んでください。</div>
         <a href="course-track-full.mp3" class="dl-btn" download>ダウンロード</a>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-card-icon">🎚️</div>
+        <div class="bonus-card-title">使用サンプル一覧</div>
+        <div class="bonus-card-desc">このコースで使用しているサンプルを、Spliceのコレクションにまとめました。必要なものをまとめて手元に揃えられます。</div>
+        <a href="https://splice.com/sounds/collections/qsdhuxhylqmekfl1swpxe5bzz1m" class="dl-btn" target="_blank" rel="noopener">Spliceで開く</a>
       </div>
     </div>
 
