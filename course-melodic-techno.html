@@ -218,6 +218,17 @@
   @media (max-width: 520px) {
     .buy-tag { font-size: 58px; }
   }
+  .buyers { display: inline-flex; align-items: center; justify-content: center; gap: 9px; margin-bottom: 14px; padding: 8px 18px; border-radius: 999px; border: 1px solid rgba(0,200,255,0.34); background: rgba(0,200,255,0.07); font-size: 13px; color: var(--text); letter-spacing: 0.04em; line-height: 1; }
+  .buyers strong { font-family: 'Bebas Neue', sans-serif; font-weight: 400; font-size: 22px; color: var(--accent); letter-spacing: 0.04em; margin: 0 1px; position: relative; top: 1px; }
+  .buyers-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); flex: none; animation: buyersPulse 2.4s ease-out infinite; }
+  @keyframes buyersPulse {
+    0%   { box-shadow: 0 0 0 0 rgba(0,200,255,0.55); }
+    70%  { box-shadow: 0 0 0 8px rgba(0,200,255,0); }
+    100% { box-shadow: 0 0 0 0 rgba(0,200,255,0); }
+  }
+  @media (prefers-reduced-motion: reduce) { .buyers-dot { animation: none; } }
+  .final p.buyers { font-size: 13px; line-height: 1; max-width: none; margin: 0 0 14px; color: var(--text); }
+  @media (max-width: 640px) { .buyers { font-size: 12px; padding: 7px 15px; } .buyers strong { font-size: 20px; } }
   .buy-tax { font-size: 12px; color: var(--muted); margin-bottom: 24px; }
   .buy-list { list-style: none; text-align: left; max-width: 340px; margin: 0 auto 28px; }
   .buy-list li { position: relative; padding: 11px 0 11px 30px; border-bottom: 1px solid var(--border); font-size: 13.5px; color: var(--text); }
@@ -338,6 +349,7 @@
       </div>
 
       <div class="hero-cta">
+        <p class="buyers"><span class="buyers-dot" aria-hidden="true"></span>すでに<strong>10</strong>名が購入</p>
         <a class="btn btn--gold" href="https://note.com/triceratechno/n/n284c3c3fa90e" target="_blank" rel="noopener">
           <span class="bgo-l1">今すぐコースを始める →</span>
           <span class="bgo-l2">全8エピソード・解説動画25本＋購入者限定特典</span>
@@ -542,6 +554,7 @@
         <li>ミックスの基準値ガイド2種</li>
         <li>無期限アクセス（視聴期限なし）</li>
       </ul>
+      <p class="buyers"><span class="buyers-dot" aria-hidden="true"></span>すでに<strong>10</strong>名が購入</p>
       <a class="btn btn--gold" href="https://note.com/triceratechno/n/n284c3c3fa90e" target="_blank" rel="noopener" style="width:100%;">
         <span class="bgo-l1">今すぐコースを始める →</span>
         <span class="bgo-l2">noteで購入・購入後すぐ視聴</span>
@@ -683,6 +696,7 @@
     <h2 class="reveal"><span style="color:var(--accent);">空</span>のプロジェクトを<br><span style="color:var(--gold);">あなただけ</span>の1曲に</h2>
     <p class="reveal">これから完成させるのは、あなただけの楽曲です。</p>
     <div class="reveal" style="display:flex; flex-direction:column; align-items:center; gap:10px;">
+      <p class="buyers"><span class="buyers-dot" aria-hidden="true"></span>すでに<strong>10</strong>名が購入</p>
       <a class="btn btn--gold" href="https://note.com/triceratechno/n/n284c3c3fa90e" target="_blank" rel="noopener">
         <span class="bgo-l1">今すぐコースを始める →</span>
         <span class="bgo-l2">全8エピソード・解説動画25本＋購入者限定特典</span>
