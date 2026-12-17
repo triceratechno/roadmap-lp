@@ -732,10 +732,14 @@ ul { list-style:none; }
 /* ===== FINAL CTA ===== */
 .finalcta-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
   gap: 20px;
   max-width: 800px;
   margin: 36px auto 0;
+}
+/* 3枚になったので広い画面では contact-inner(720px) の外へ広げる */
+@media (min-width: 1100px) {
+  .finalcta-grid { max-width: none; margin-left: -160px; margin-right: -160px; }
 }
 .finalcta-card {
   display: flex;
@@ -753,6 +757,7 @@ ul { list-style:none; }
   border-color: rgba(0,200,255,0.45);
   box-shadow: 0 14px 40px rgba(0,0,0,0.5);
 }
+.finalcta-card--mid:hover { border-color: rgba(168,120,255,0.5); }
 .finalcta-card--next:hover { border-color: rgba(245,197,24,0.5); }
 .finalcta-thumb {
   position: relative;
@@ -784,6 +789,7 @@ ul { list-style:none; }
   letter-spacing: 0.03em; margin-bottom: 7px;
 }
 .finalcta-btn-sub { display: block; font-size: 12.5px; color: var(--accent); letter-spacing: 0.05em; }
+.finalcta-card--mid .finalcta-btn-sub { color: #c4a6ff; }
 .finalcta-card--next .finalcta-btn-sub { color: #f5c518; }
 .finalcta-work {
   margin-top: 44px; padding-top: 26px;
@@ -792,6 +798,11 @@ ul { list-style:none; }
 }
 .finalcta-work a { color: #b4b4cc; text-decoration: underline; text-underline-offset: 3px; }
 .finalcta-work a:hover { color: var(--accent); }
+/* 中間幅では3枚とも1行に収まるぶんカードが細いので、サブ行を折り返させない */
+@media (min-width: 560px) and (max-width: 1099px) {
+  .finalcta-body { padding: 18px 16px 20px; }
+  .finalcta-btn-sub { font-size: 12px; letter-spacing: 0.02em; }
+}
 
 .hero-scroll {
   position: absolute;
@@ -2460,6 +2471,16 @@ ul { list-style:none; }
           <div class="finalcta-body">
             <span class="finalcta-btn-main">DTMの地図</span>
             <span class="finalcta-btn-sub">¥1,980 ・ まず全体像をつかむ →</span>
+          </div>
+        </a>
+        <a class="finalcta-card finalcta-card--mid" href="https://triceratechno.github.io/roadmap-lp/course-melodic-techno.html">
+          <div class="finalcta-thumb">
+            <span class="level-badge level-badge--mid"><i class="fa-solid fa-headphones"></i> 中級者のための</span>
+            <img src="hero-thumb-melodic.jpg" alt="NEW WORLD メロディックテクノ 0→1曲完成コース" loading="lazy">
+          </div>
+          <div class="finalcta-body">
+            <span class="finalcta-btn-main">NEW WORLD</span>
+            <span class="finalcta-btn-sub">¥6,980 ・ 1曲を通しで作る →</span>
           </div>
         </a>
         <a class="finalcta-card finalcta-card--next" href="https://triceratechno.github.io/roadmap-lp/triceratechno-lp.html">
