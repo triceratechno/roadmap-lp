@@ -129,6 +129,8 @@
   .video-placeholder:hover .video-play .yt-bg { fill: #ff2323; }
   .video-play .yt-tri { fill: #fff; }
   .video-text { font-size: 11px; letter-spacing: 0.2em; color: rgba(255,255,255,0.8); text-transform: uppercase; z-index: 1; }
+  .video-placeholder.is-soon { cursor: default; }
+  .video-soon-badge { z-index: 1; font-family: 'Bebas Neue', sans-serif; font-size: 15px; letter-spacing: 0.2em; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 7px 22px; background: rgba(0,0,0,0.45); }
   .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
   /* ===== FEATURE CARDS (What you get) ===== */
@@ -336,15 +338,15 @@
       <p class="hero-brand">NEW WORLD</p>
       <h1 class="hero-title"><span class="line1">世界レベルのメロディックテクノを</span><span class="ac">ゼロ</span>から<span class="zero">1曲完成</span>まで</h1>
       <p class="hero-sub">空のプロジェクトから、リリースできる1曲へ。<br>アイデア出し・キック・ベース・ドラムス・ボーカル・シンセ・アレンジ・ミックス・マスタリング——<strong>制作の全工程を、私と一緒にあなたのPC上で完全再現しましょう。</strong></p>
-      <!-- トレーラー動画：現在は仮動画。完成後 href を本番トレーラーURLに差し替え -->
+      <!-- トレーラー動画：制作中。完成したら <div class="video-placeholder is-soon"> を
+           <a class="video-placeholder" href="（YouTube URL）"> に戻し、
+           video-soon-badge を video-play（YouTubeアイコン）に差し替える -->
       <div class="trailer-wrap">
         <div class="video-frame">
-          <a class="video-placeholder" href="https://youtu.be/47JWYmvcb_A" aria-label="コーストレーラーを再生" style="background-image:url('hero-thumb-melodic.jpg');">
-            <span class="video-play" aria-hidden="true">
-              <svg viewBox="0 0 68 48"><path class="yt-bg" d="M66.52 7.74c-.78-2.93-2.49-5.42-5.42-6.19C55.79 0 34 0 34 0S12.21 0 6.9 1.55c-2.93.77-4.64 3.26-5.42 6.19C0 13.05 0 24 0 24s0 10.95 1.48 16.26c.78 2.93 2.49 5.42 5.42 6.19C12.21 48 34 48 34 48s21.79 0 27.1-1.55c2.93-.77 4.64-3.26 5.42-6.19C68 34.95 68 24 68 24s0-10.95-1.48-16.26z"/><path class="yt-tri" d="M45 24 27 14v20z"/></svg>
-            </span>
+          <div class="video-placeholder is-soon" style="background-image:url('hero-thumb-melodic.jpg');">
+            <span class="video-soon-badge">COMING SOON</span>
             <span class="video-text">Course Trailer</span>
-          </a>
+          </div>
         </div>
       </div>
 
