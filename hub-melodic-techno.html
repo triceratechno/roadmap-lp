@@ -195,7 +195,18 @@ button.dl-btn{border:none;cursor:pointer;font-family:'Noto Sans JP',sans-serif}
 .coupon-list{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-direction:column;gap:7px;text-align:left}
 .coupon-list li{position:relative;padding-left:22px;font-size:13px;color:#ccc;line-height:1.7;margin:0}
 .coupon-list li::before{content:"✓";position:absolute;left:2px;top:0;color:var(--gold);font-weight:700}
-".coupon-list li strong{color:var(--white)}
+"".coupon-list li strong{color:var(--white)}
+
+/* SERUM プリセット一覧 */
+.preset-table{border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;background:var(--panel);overflow:hidden;margin:22px 0}
+.preset-row{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:14px 20px;border-top:1px solid var(--border)}
+.preset-row:first-child{border-top:none}
+.preset-slot{font-size:12.5px;font-weight:700;color:var(--white);letter-spacing:.04em;line-height:1.6}
+.preset-val{font-size:12.5px;color:#ccc;line-height:1.7;min-width:0;word-break:break-word}
+.preset-val .pack{display:block;font-size:11.5px;color:var(--muted);margin-bottom:2px}
+.preset-val.is-todo{color:#6a6a6a}
+.preset-val.is-todo::before{content:"調査中";display:inline-block;font-family:'Bebas Neue',sans-serif;font-size:10px;letter-spacing:.16em;color:#5a5a5a;border:1px solid #333;border-radius:3px;padding:1px 7px;vertical-align:1px}
+@media (max-width:560px){.preset-row{grid-template-columns:1fr;gap:4px;padding:13px 16px}}
 
 @media (max-width:560px){.bonus-sec{padding:22px 18px}}
 
@@ -1057,6 +1068,60 @@ body.yt-open{overflow:hidden}
         <li>楽曲の<strong>メロディを分解</strong>して、どう組み立てられているかを掴む</li>
         <li>メロディに掛ける<strong>エフェクト</strong>を一通り身につける</li>
       </ul>
+    </div>
+
+    <h2>使用しているSERUMプリセット</h2>
+    <p>この楽曲のシンセは、すべて Xfer Records <strong>Serum</strong> で鳴らしています。各トラックで読み込んでいるプリセットの一覧です。同じプリセットを読み込めば、同じ出発点から音作りを始められます。</p>
+
+    <div class="preset-table">
+      <div class="preset-row">
+        <div class="preset-slot">top bass</div>
+        <div class="preset-val"><span class="pack">loopsy.store MELODIC TECHNO for Serum 2</span>lead - consciousness</div>
+      </div>
+      <div class="preset-row">
+        <div class="preset-slot">sub bass</div>
+        <div class="preset-val is-todo"></div>
+      </div>
+      <div class="preset-row">
+        <div class="preset-slot">top bass +1oct</div>
+        <div class="preset-val"><span class="pack">loopsy.store MELODIC TECHNO for Serum 2</span>lead - consciousness</div>
+      </div>
+      <div class="preset-row">
+        <div class="preset-slot">top bass 2</div>
+        <div class="preset-val is-todo"></div>
+      </div>
+      <div class="preset-row">
+        <div class="preset-slot">main lead</div>
+        <div class="preset-val is-todo"></div>
+      </div>
+      <div class="preset-row">
+        <div class="preset-slot">main lead +1oct</div>
+        <div class="preset-val is-todo"></div>
+      </div>
+      <div class="preset-row">
+        <div class="preset-slot">stab</div>
+        <div class="preset-val is-todo"></div>
+      </div>
+      <div class="preset-row">
+        <div class="preset-slot">stab dry</div>
+        <div class="preset-val is-todo"></div>
+      </div>
+      <div class="preset-row">
+        <div class="preset-slot">LD reese1</div>
+        <div class="preset-val is-todo"></div>
+      </div>
+      <div class="preset-row">
+        <div class="preset-slot">LD reese2</div>
+        <div class="preset-val is-todo"></div>
+      </div>
+      <div class="preset-row">
+        <div class="preset-slot">ambience</div>
+        <div class="preset-val is-todo"></div>
+      </div>
+    </div>
+
+    <div class="info-box">
+      「調査中」の項目は、確認でき次第このページに追記します。<strong>追加されたタイミングで、はじめにの更新情報に記載します。</strong>
     </div>
 
     <div class="bonus-sec">
